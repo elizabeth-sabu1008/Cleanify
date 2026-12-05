@@ -97,7 +97,3 @@ Contributions, issues and feature requests are welcome! Feel free to open an iss
 
 ## 👩‍💻 Author 
  @elizabeth-sabu1008
-
-## 📄 License
-
-This project is open source. Add a license of your choice (for example [MIT](https://choosealicense.com/licenses/mit/)) and update this section.
