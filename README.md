@@ -95,9 +95,8 @@ Contributions, issues and feature requests are welcome! Feel free to open an iss
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 👩‍💻 Author - @elizabeth-sabu1008
-
-**Your Name** – 
+## 👩‍💻 Author 
+ @elizabeth-sabu1008
 
 ## 📄 License
 
